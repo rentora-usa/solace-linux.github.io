@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community — Solace OS</title>
+<meta name="description" content="Solace is maintained in the open by the people who run it daily — here's where to find them and how to contribute.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2 L12 22 M3 7 L21 17 M21 7 L3 17" stroke="currentColor" stroke-width="1" opacity="0.45"/></svg></span>Solace</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="features.html">Features</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="performance.html">Performance</a>
+      <a href="community.html" class="is-active" aria-current="page">Community</a>
+      <a href="docs.html">Docs</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="phase-toggle" id="phaseToggle" type="button" aria-label="Switch between day and night phase" aria-pressed="false">
+        <span class="phase-track">
+          <span class="phase-icon sun" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13"><circle cx="12" cy="12" r="4.4" fill="currentColor"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="1.5" x2="12" y2="4.2"/><line x1="12" y1="19.8" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4.2" y2="12"/><line x1="19.8" y1="12" x2="22.5" y2="12"/><line x1="4.4" y1="4.4" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.6" y2="19.6"/><line x1="4.4" y1="19.6" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.6" y2="4.4"/></g></svg></span>
+          <span class="phase-icon moon" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5Z" fill="currentColor"/></svg></span>
+          <span class="phase-knob"></span>
+        </span>
+      </button>
+      <a class="btn-github" href="docs.html" aria-label="View source on GitHub"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.58 2.36 1.12 2.93.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .28.18.61.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg></a>
+      <a class="btn-primary" href="docs.html#download">Get Solace</a>
+    </div>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="features.html">Features</a>
+    <a href="desktop.html">Desktop</a>
+    <a href="performance.html">Performance</a>
+    <a href="community.html">Community</a>
+    <a href="docs.html">Docs</a>
+    <a href="docs.html#download" class="btn-primary">Get Solace</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="section-inner page-hero-inner reveal">
+      <div class="breadcrumb"><a href="index.html">Solace</a><span>/</span>Community</div>
+      <span class="eyebrow">Built in the open</span>
+      <h1>Maintained by the people who run it.</h1>
+      <p>No corporate roadmap dictating direction — releases are shaped by the people filing issues, reviewing patches, and running it on their own machines.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 10px;">
+    <div class="section-inner">
+      <div class="stat-strip reveal">
+        <div class="stat-card"><span class="stat-num" data-target="340" data-suffix="+">0</span><span class="stat-label">active contributors</span></div>
+        <div class="stat-card" style="--delay:.06s"><span class="stat-num" data-target="6900" data-suffix="+">0</span><span class="stat-label">community-maintained packages</span></div>
+        <div class="stat-card" style="--delay:.12s"><span class="stat-num" data-target="61">0</span><span class="stat-label">countries represented</span></div>
+        <div class="stat-card" style="--delay:.18s"><span class="stat-num" data-target="2100" data-suffix="+">0</span><span class="stat-label">forum threads answered</span></div>
+      </div>
+
+      <div class="section-head reveal">
+        <span class="eyebrow">In their words</span>
+        <h2>What people building on Solace say.</h2>
+      </div>
+      <div class="quote-grid reveal">
+        <figure class="quote-card">
+          <blockquote>Switched three machines over in a weekend and never opened a package-conflict thread again. The snapshot rollback alone earned it a permanent spot.</blockquote>
+          <figcaption><span class="qc-avatar" style="--h:210"></span><div><strong>Mara T.</strong><span>Backend engineer</span></div></figcaption>
+        </figure>
+        <figure class="quote-card" style="--delay:.06s">
+          <blockquote>The phase-aware theming sounds like a gimmick until you're still coding at 1am and the whole desktop has quietly dimmed itself.</blockquote>
+          <figcaption><span class="qc-avatar" style="--h:35"></span><div><strong>Devon R.</strong><span>Indie game developer</span></div></figcaption>
+        </figure>
+        <figure class="quote-card" style="--delay:.12s">
+          <blockquote>I run it headless on four build servers. 412MB idle isn't marketing copy — that's what `free -h` actually says on boot.</blockquote>
+          <figcaption><span class="qc-avatar" style="--h:150"></span><div><strong>Priya K.</strong><span>DevOps lead</span></div></figcaption>
+        </figure>
+        <figure class="quote-card" style="--delay:.02s">
+          <blockquote>My first patch was a typo fix in the docs. Someone reviewed it in an hour and walked me through opening a second, bigger one.</blockquote>
+          <figcaption><span class="qc-avatar" style="--h:280"></span><div><strong>Sofia L.</strong><span>Student, first-time contributor</span></div></figcaption>
+        </figure>
+        <figure class="quote-card" style="--delay:.08s">
+          <blockquote>Cross-arch builds meant I could package for both my desktop and my Pi cluster from the same laptop. That alone saved a whole evening.</blockquote>
+          <figcaption><span class="qc-avatar" style="--h:95"></span><div><strong>Omar F.</strong><span>Homelab hobbyist</span></div></figcaption>
+        </figure>
+        <figure class="quote-card" style="--delay:.14s">
+          <blockquote>The permission prompts are the first sandboxing UI I've used that I didn't immediately start clicking through without reading.</blockquote>
+          <figcaption><span class="qc-avatar" style="--h:320"></span><div><strong>Elin V.</strong><span>Security researcher</span></div></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <span class="eyebrow">Get involved</span>
+        <h2>From first patch to maintainer.</h2>
+      </div>
+      <div class="steps-list reveal">
+        <div class="step-row">
+          <span class="step-num">01</span>
+          <div><h3>Fork and build locally</h3><p>Clone the base repo and run the included build script — it compiles a bootable image in a container, no host system changes required.</p></div>
+        </div>
+        <div class="step-row">
+          <span class="step-num">02</span>
+          <div><h3>Pick up a "starter" issue</h3><p>The tracker labels beginner-friendly issues separately from ones that need deep system knowledge — most people start with docs or packaging fixes.</p></div>
+        </div>
+        <div class="step-row">
+          <span class="step-num">03</span>
+          <div><h3>Open a pull request</h3><p>CI runs the same benchmark and boot tests used on release day, so you'll know before a human reviewer does if something regressed.</p></div>
+        </div>
+        <div class="step-row">
+          <span class="step-num">04</span>
+          <div><h3>Join the maintainer rotation</h3><p>Regular contributors are invited to review queues for their area — packaging, compositor, or docs — on a rolling, informal basis.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <span class="eyebrow">Meet up</span>
+        <h2>Upcoming community events.</h2>
+      </div>
+      <div class="event-grid reveal">
+        <div class="event-card">
+          <span class="event-date">Sept 12 · Online</span>
+          <h3>Monthly release triage</h3>
+          <p>Open call to review open issues before the next snapshot cuts. Anyone can join and pick up a ticket.</p>
+        </div>
+        <div class="event-card">
+          <span class="event-date">Oct 3 · Berlin</span>
+          <h3>Packaging workshop</h3>
+          <p>Hands-on session on writing and submitting a new package manifest, for first-timers and veterans alike.</p>
+        </div>
+        <div class="event-card">
+          <span class="event-date">Nov 14 · Online</span>
+          <h3>Compositor deep dive</h3>
+          <p>A walkthrough of the Wayland compositor internals with the maintainers who wrote it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <span class="eyebrow">Find us</span>
+        <h2>Where the conversation happens.</h2>
+      </div>
+      <div class="link-grid reveal">
+        <div class="link-card">
+          <h3>Forum</h3>
+          <p>Long-form discussion, release announcements, and support threads that stick around.</p>
+          <a href="#" class="btn-ghost">Visit forum</a>
+        </div>
+        <div class="link-card">
+          <h3>Chat</h3>
+          <p>Real-time help and day-to-day development conversation across a handful of topic channels.</p>
+          <a href="#" class="btn-ghost">Join chat</a>
+        </div>
+        <div class="link-card">
+          <h3>Source</h3>
+          <p>Every repository — base system, compositor, package index — lives in the open under one org.</p>
+          <a href="#" class="btn-ghost">Browse source</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>Solace</a>
+      <p>An operating system that keeps pace with you.</p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col"><h4>Product</h4><a href="features.html">Features</a><a href="desktop.html">Desktop</a><a href="docs.html#download">Download</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="docs.html">Documentation</a><a href="performance.html">Performance</a><a href="docs.html#faq">FAQ</a></div>
+      <div class="footer-col"><h4>Community</h4><a href="community.html">Forum</a><a href="community.html">Chat</a><a href="community.html">Contribute</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="#">License (GPLv3)</a><a href="#">Privacy</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Solace OS. Free &amp; open source.</span><span>Built for the terminal-first.</span></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
