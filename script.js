@@ -28,7 +28,7 @@
     }
   })();
 
-  phaseToggle.addEventListener('click', () => {
+  if (phaseToggle) phaseToggle.addEventListener('click', () => {
     const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     applyTheme(next);
   });
@@ -38,7 +38,7 @@
      ------------------------------------------------------------------- */
   const nav = document.getElementById('nav');
   const navBurger = document.getElementById('navBurger');
-  navBurger.addEventListener('click', () => {
+  if (navBurger && nav) navBurger.addEventListener('click', () => {
     const isOpen = nav.classList.toggle('is-open');
     navBurger.setAttribute('aria-expanded', String(isOpen));
   });
@@ -134,7 +134,8 @@
       }
     });
   }, { threshold: 0.4 });
-  bootObserver.observe(document.getElementById('bootTerminal'));
+  const __bt=document.getElementById('bootTerminal');
+  if(__bt) bootObserver.observe(__bt);
 
   /* ---------------------------------------------------------------------
      Desktop showcase tabs
@@ -256,7 +257,8 @@
       }
     });
   }, { threshold: 0.4 });
-  cliObserver.observe(document.getElementById('cliLines').closest('.terminal-window'));
+  const __cl=document.getElementById('cliLines');
+  if(__cl){ const __tw=__cl.closest('.terminal-window'); if(__tw) cliObserver.observe(__tw);}
 
 })();
 
