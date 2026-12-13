@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roadmap â€” Solace OS</title>
+<meta name="description" content="What's shipped in Solace OS, what's in progress, and what's planned.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="app/app.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2 L12 22 M3 7 L21 17 M21 7 L3 17" stroke="currentColor" stroke-width="1" opacity="0.45"/></svg></span>Solace</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="features.html">Features</a>
+      <a href="desktop.html">Desktop</a>
+      <a href="performance.html">Performance</a>
+      <a href="blog.html">Blog</a>
+      <a href="community.html">Community</a>
+      <a href="docs.html">Docs</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="phase-toggle" id="phaseToggle" type="button" aria-label="Switch between day and night phase" aria-pressed="false">
+        <span class="phase-track">
+          <span class="phase-icon sun" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13"><circle cx="12" cy="12" r="4.4" fill="currentColor"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="1.5" x2="12" y2="4.2"/><line x1="12" y1="19.8" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4.2" y2="12"/><line x1="19.8" y1="12" x2="22.5" y2="12"/><line x1="4.4" y1="4.4" x2="6.3" y2="6.3"/><line x1="17.7" y1="17.7" x2="19.6" y2="19.6"/><line x1="4.4" y1="19.6" x2="6.3" y2="17.7"/><line x1="17.7" y1="6.3" x2="19.6" y2="4.4"/></g></svg></span>
+          <span class="phase-icon moon" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a6.8 6.8 0 0 0 10.5 10.5Z" fill="currentColor"/></svg></span>
+          <span class="phase-knob"></span>
+        </span>
+      </button>
+      <a class="btn-github" href="https://github.com/rentora-usa/solace-os" target="_blank" rel="noopener noreferrer" aria-label="View source on GitHub"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.5 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.58 2.36 1.12 2.93.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .28.18.61.69.5A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg></a>
+      <a class="btn-primary" href="docs.html#download">Get Solace</a>
+    </div>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile">
+    <a href="features.html">Features</a>
+    <a href="desktop.html">Desktop</a>
+    <a href="performance.html">Performance</a>
+    <a href="blog.html">Blog</a>
+    <a href="community.html">Community</a>
+    <a href="docs.html">Docs</a>
+    <a href="support.html">Support</a>
+    <a href="account.html">Account</a>
+    <a href="docs.html#download" class="btn-primary">Get Solace</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="section-inner page-hero-inner reveal">
+      <div class="breadcrumb"><a href="index.html">Solace</a><span>/</span>Roadmap</div>
+      <span class="eyebrow">Roadmap</span>
+      <h1>What's shipped, what's next.</h1>
+      <p>An honest view of where Solace is. Everything under "Shipped" is in the 14.2 image you can download today.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px">
+    <div class="section-inner">
+      <div class="c-roadmap reveal">
+        <div class="c-lane" style="--lane:#61c454">
+          <div class="c-lane-head"><h3>Shipped</h3><span class="c-pill">14.2</span></div>
+          <div class="c-road"><h4>Atomic updates &amp; rollback</h4><p>Whole-OS snapshots via bootc. Updates stage in the background, and rollback works from the desktop, the CLI or the boot menu.</p></div>
+          <div class="c-road"><h4>Custom Solace desktop</h4><p>A Wayland shell on niri, with its own bar, dock, launcher, notifications, control center, settings and lock screen.</p></div>
+          <div class="c-road"><h4>Phase-aware theming</h4><p>A continuous day/night blend across the shell, with GTK apps, Firefox and the terminal following along.</p></div>
+          <div class="c-road"><h4>Sandboxed apps by default</h4><p><code>solace install</code> uses Flathub sandboxes; system packages can be layered with <code>--layer</code>.</p></div>
+          <div class="c-road"><h4>The <code>solace</code> CLI</h4><p>status, update, rollback, install, remove, search, sync, verify, phase, autostage.</p></div>
+          <div class="c-road"><h4>Branded boot &amp; login</h4><p>A custom Plymouth splash and SDDM login screen in the Solace palette.</p></div>
+        </div>
+
+        <div class="c-lane" style="--lane:var(--accent)">
+          <div class="c-lane-head"><h3>In progress</h3><span class="c-pill">next</span></div>
+          <div class="c-road"><h4>Signed images</h4><p>Cosign signatures on every snapshot, with a policy so machines refuse unsigned updates.</p></div>
+          <div class="c-road"><h4>Live session ISO</h4><p>"Try Solace" without installing, straight from the USB stick.</p></div>
+          <div class="c-road"><h4>Solace-styled permission prompts</h4><p>Sandbox and polkit prompts that match the desktop, with a single list of every grant.</p></div>
+          <div class="c-road"><h4>Published benchmarks</h4><p>Reproducible boot-time and memory measurements, with the scripts to run them yourself.</p></div>
+        </div>
+
+        <div class="c-lane" style="--lane:var(--accent-2)">
+          <div class="c-lane-head"><h3>Planned</h3><span class="c-pill">later</span></div>
+          <div class="c-road"><h4>ARM64 image</h4><p>For the Raspberry Pi 4/5 and other ARM boards.</p></div>
+          <div class="c-road"><h4>Server image</h4><p>Headless, with the same snapshots and rollback, but no desktop.</p></div>
+          <div class="c-road"><h4>WSL image</h4><p>Solace's userland alongside Windows.</p></div>
+          <div class="c-road"><h4>One declarative system file</h4><p>Packages, services and dotfiles described in one readable manifest.</p></div>
+          <div class="c-road"><h4>Persistent tiling layouts</h4><p>Window layouts that survive reboots.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="section-inner">
+      <div class="section-head reveal"><span class="eyebrow">Changelog</span><h2>Release history.</h2></div>
+      <div class="c-timeline reveal">
+        <div class="c-tl-item">
+          <time>Dec 2026</time><div class="c-tl-rail"></div>
+          <div class="c-tl-body">
+            <h4>14.2 "Aurora": first public image</h4>
+            <ul>
+              <li>Fedora 44 bootc base with atomic updates and rollback</li>
+              <li>The Solace desktop on the niri compositor</li>
+              <li>Phase engine, six accent palettes and the living wallpaper</li>
+              <li>The <code>solace</code> CLI, plus overnight update staging that never reboots for you</li>
+              <li>Installer ISO for x86_64 (3.1 GB)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="c-muted reveal" style="margin-top:8px;font-size:14px">Every snapshot is built in public. <a href="https://github.com/rentora-usa/solace-os/actions" target="_blank" rel="noopener" style="color:var(--accent)">See all builds on GitHub →</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>Solace</a>
+      <p>An operating system that keeps pace with you.</p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col"><h4>Product</h4><a href="features.html">Features</a><a href="desktop.html">Desktop</a><a href="docs.html#download">Download</a><a href="roadmap.html">Roadmap</a></div>
+      <div class="footer-col"><h4>Resources</h4><a href="docs.html">Documentation</a><a href="help.html">Help center</a><a href="support.html">Support</a><a href="performance.html">Performance</a></div>
+      <div class="footer-col"><h4>Community</h4><a href="blog.html">Blog</a><a href="community.html">Get involved</a><a href="write.html">Write a post</a><a href="https://github.com/rentora-usa/solace-os" target="_blank" rel="noopener">Source</a></div>
+      <div class="footer-col"><h4>Legal</h4><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">License (GPLv3)</a><a href="privacy.html">Privacy</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Solace OS. Free &amp; open source.</span><span>Built for the terminal-first.</span></div>
+</footer>
+
+<script src="script.js"></script>
+<script type="module" src="app/core.js"></script>
+</body>
+</html>
